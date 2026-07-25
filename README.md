@@ -25,9 +25,6 @@
 
 ---
 
-## 🚀 Projects
-(Projects yaha add karenge)
-
 ---
 
 ## 📫 Contact
